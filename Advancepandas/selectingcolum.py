@@ -14,6 +14,8 @@ df = pd.DataFrame(data)
 
 print(df.isnull().sum())
 
-df.loc
+df.loc[1,"Name"] = "parbar"
+df.loc[6,"Age"] = 24
 print(df)
+print(df.isnull().sum())
 
